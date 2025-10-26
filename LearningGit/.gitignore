@@ -1,0 +1,7 @@
+/bin/
+.classPath
+/.project
+/.settings/org.eclipse.core.resources.prefs
+/.setting/org.eclipse.jdt.core.prefs
+
+/.classpath
